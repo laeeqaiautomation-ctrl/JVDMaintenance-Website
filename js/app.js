@@ -149,6 +149,14 @@
   const fallback = document.getElementById("form-fallback");
   if (fallback) fallback.hidden = true;
 
+  // The fixed bar would cover the form, so hide it while the form is in view.
+  const actionBar = document.querySelector(".mobile-action-bar");
+  if (form && actionBar && "IntersectionObserver" in window) {
+    new IntersectionObserver(([entry]) => {
+      actionBar.classList.toggle("is-hidden", entry.isIntersecting);
+    }, { rootMargin: "0px 0px -35% 0px" }).observe(form);
+  }
+
   const year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
 })();
