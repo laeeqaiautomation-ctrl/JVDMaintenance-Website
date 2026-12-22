@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="1" y="1" width="62" height="62" fill="#101D35" stroke="#C49A55" stroke-width="1.5"/>
+  <rect x="6" y="6" width="52" height="52" fill="none" stroke="#d9c69f" stroke-width=".7"/>
+  <text x="32" y="39" fill="#e2c98f" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" text-anchor="middle" letter-spacing="-1">JVD</text>
+</svg>
