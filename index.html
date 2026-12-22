@@ -65,17 +65,17 @@
             <div class="form-grid">
               <div class="field">
                 <label for="customer-name">Your name <span aria-hidden="true">*</span></label>
-                <input id="customer-name" name="name" type="text" autocomplete="name" inputmode="text" maxlength="70" required placeholder="e.g. Alex Smith">
+                <input id="customer-name" aria-describedby="name-error" autocapitalize="words" name="name" type="text" autocomplete="name" inputmode="text" maxlength="70" required placeholder="e.g. Alex Smith">
                 <small class="field-error" id="name-error"></small>
               </div>
               <div class="field">
                 <label for="suburb">Suburb <span aria-hidden="true">*</span></label>
-                <input id="suburb" name="suburb" type="text" autocomplete="address-level2" inputmode="text" maxlength="70" required placeholder="e.g. Lotus River">
+                <input id="suburb" aria-describedby="suburb-error" autocapitalize="words" name="suburb" type="text" autocomplete="address-level2" inputmode="text" maxlength="70" required placeholder="e.g. Lotus River">
                 <small class="field-error" id="suburb-error"></small>
               </div>
               <div class="field field--full">
                 <label for="service">Service needed <span aria-hidden="true">*</span></label>
-                <select id="service" name="service" required>
+                <select id="service" aria-describedby="service-error" name="service" required>
                   <option value="">Choose a service</option>
                   <option>Plumbing & Leak Repairs</option>
                   <option>Bathroom & Kitchen Fixtures</option>
@@ -99,7 +99,7 @@
               </div>
               <div class="field field--full">
                 <label for="description">Briefly describe the job <span aria-hidden="true">*</span></label>
-                <textarea id="description" name="description" rows="3" maxlength="600" required placeholder="What needs repairing or installing?"></textarea>
+                <textarea id="description" aria-describedby="description-error" autocapitalize="sentences" name="description" rows="3" maxlength="600" required placeholder="What needs repairing or installing?"></textarea>
                 <div class="field-meta"><small class="field-error" id="description-error"></small><small id="char-count">0 / 600</small></div>
               </div>
             </div>
