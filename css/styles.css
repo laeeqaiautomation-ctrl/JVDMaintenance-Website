@@ -101,3 +101,6 @@ h2{margin-bottom:.45em}
 @media(min-width:700px){.form-grid{grid-template-columns:1fr 1fr}.field--full{grid-column:1/-1}.steps{grid-template-columns:repeat(3,1fr)}.project-grid{grid-template-columns:repeat(3,1fr)}.reviews-grid,.faq-grid,.contact-grid{grid-template-columns:1fr 1fr;gap:56px}}
 @media(min-width:960px){body{padding-bottom:0}.menu-toggle,.mobile-action-bar{display:none}.primary-nav{display:flex;width:auto;flex-direction:row;align-items:center;gap:28px;padding:0}.primary-nav a{min-width:48px;justify-content:center}.hero{grid-template-columns:1fr 1fr}.hero__copy{align-self:center;padding:72px 64px}.hero__photo{order:0;aspect-ratio:auto;min-height:520px}.services{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Hide the fixed bar while the quote form is on screen */
+.mobile-action-bar.is-hidden{display:none}
